@@ -1,6 +1,6 @@
 > **注意：**
 >
-> Cornerstone SDK 仅支持 Visual Studio 2017 及以上版本。如果使用 Visual Studio 2017，请确保版本在 15.5 及以上（即 MSVC 版本在 19.12 及以上）。
+> Cornerstone SDK 仅支持 Visual Studio 2017 及以上版本且要求安装 `使用 C++ 的桌面开发` 工作负载。如果使用 Visual Studio 2017，请确保版本在 15.5 及以上（即 MSVC 版本在 19.12 及以上）。
 
 > **提示：**
 >
@@ -12,7 +12,7 @@
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs-download.png)
 
-安装时请选择 `使用 C++ 的桌面开发` 工作负载。
+安装时请选择安装 `使用 C++ 的桌面开发` 工作负载。
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs-workload.png)
 
