@@ -14,7 +14,9 @@
 
   - [使用 VSC + GN + Ninja](https://github.com/Sc-Softs/CornerstoneSDK/wiki/构建插件-VSC-GN-Ninja)
 
-- [API 和其他函数参考](https://github.com/Sc-Softs/CornerstoneSDK/wiki/参考)
+- [枚举参考](https://github.com/Sc-Softs/CornerstoneSDK/wiki/枚举参考)
+
+- [API 和其他函数参考](https://github.com/Sc-Softs/CornerstoneSDK/wiki/函数参考)
 
 ---
 
