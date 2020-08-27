@@ -20,4 +20,4 @@
 
 ---
 
-[Corn SDK 文档](https://www.kancloud.cn/sswockssw/qqrobot)
+[Corn SDK 文档](https://www.kancloud.cn/sswockssw/qqrobot/1228179)
