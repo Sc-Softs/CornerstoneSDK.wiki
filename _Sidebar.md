@@ -1,10 +1,10 @@
 - [首页](https://github.com/Sc-Softs/CornerstoneSDK/wiki/Home)
 
-- [开发插件前的准备](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件前的准备)
+- [准备开发环境](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境)
 
-  - [使用 VS + MSVC](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件前的准备-VS-MSVC)
+  - [使用 VS + MSVC](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境-VS-MSVC)
 
-  - [使用 VSC + GN + Ninja](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件前的准备-VSC-GN-Ninja)
+  - [使用 VSC + GN + Ninja](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境-VSC-GN-Ninja)
 
   - 使用 CMake（测试中）
 
