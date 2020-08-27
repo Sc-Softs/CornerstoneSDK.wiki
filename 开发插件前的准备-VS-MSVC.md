@@ -12,7 +12,7 @@
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs-download.png)
 
-安装时请选择安装 `使用 C++ 的桌面开发` 工作负载。
+安装时请选择 `使用 C++ 的桌面开发` 工作负载。
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs-workload.png)
 
