@@ -4,7 +4,7 @@
 
 > **提示：**
 >
-> 如果已经安装了合适版本的 Visual Studio ，请前往下一节。
+> 如果已经安装了合适版本的 Visual Studio ，请前往下一页。
 
 ## 安装 Visual Studio
 
@@ -16,5 +16,5 @@
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs-workload.png)
 
-使用 Visual Studio 打开 `CornerstoneSDK.sln`，然后请前往下一节。
+使用 Visual Studio 打开 `CornerstoneSDK.sln`，然后请前往下一页。
 
