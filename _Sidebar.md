@@ -10,7 +10,7 @@
 
 - [开发插件](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件)
 
-- 构建插件
+- [构建插件](https://github.com/Sc-Softs/CornerstoneSDK/wiki/构建插件)
 
   - [使用 VS + MSVC](https://github.com/Sc-Softs/CornerstoneSDK/wiki/构建插件-VS-MSVC)
 
