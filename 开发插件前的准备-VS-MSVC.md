@@ -4,7 +4,7 @@
 
 > **提示：**
 >
-> 如果已经安装了合适版本的 Visual Studio ，请前往下一页。
+> 如果已经安装了合适版本的 Visual Studio ，请前往下一节。
 
 ## 安装 Visual Studio
 
@@ -15,6 +15,8 @@
 安装时请选择 `使用 C++ 的桌面开发` 工作负载。
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs-workload.png)
+
+## 打开 Cornerstone SDK
 
 使用 Visual Studio 打开 `CornerstoneSDK.sln`，然后请前往下一页。
 
