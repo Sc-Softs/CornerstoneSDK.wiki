@@ -4,7 +4,7 @@
 
 > **提示：**
 >
-> 如果已经安装了合适版本的 Visual Studio ，请前往下一节。
+> 如果已经安装了合适版本的 Visual Studio ，请前往 [下一节](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件前的准备-VS-MSVC#打开-cornerstone-sdk)。
 
 ## 安装 Visual Studio
 
@@ -18,5 +18,5 @@
 
 ## 打开 Cornerstone SDK
 
-使用 Visual Studio 打开 `CornerstoneSDK.sln`，然后请前往下一页。
+使用 Visual Studio 打开 `CornerstoneSDK.sln`，然后请前往 [下一页](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件)。
 
