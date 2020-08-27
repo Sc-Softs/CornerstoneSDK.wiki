@@ -8,7 +8,7 @@
 
 ## 安装 Visual Studio
 
-请前往 [Visual Studio 官网](https://visualstudio.microsoft.com/vs/) 下载 Visual Studio 2019 社区版（若要用于商业用途请勿使用社区版）。
+请前往 [Visual Studio 官网下载页面](https://visualstudio.microsoft.com/zh-hans/downloads/) 下载 Visual Studio 2019 社区版（若要用于商业用途请勿使用社区版）。
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs.png)
 
