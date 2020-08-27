@@ -36,7 +36,7 @@
 
 - [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 
-![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vs-plugin.png)
+![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vsc-plugin.png)
 
 ## 打开 Cornerstone SDK
 
