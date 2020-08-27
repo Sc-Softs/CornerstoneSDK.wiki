@@ -10,7 +10,7 @@
 
 前往 [tdm-gcc 官网下载页面](https://jmeubank.github.io/tdm-gcc/download/) 下载并安装 tdm-gcc-x.x.x.exe。
 
-> **提示：**
+> **注意：**
 >
 > 下载文件名中**不带** `64` 的 tdm-gcc 会使配置更简单。
 
