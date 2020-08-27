@@ -1,4 +1,4 @@
-如果遇到问题可以尝试：
+如果您遇到问题可以尝试：
 
 - 提交 [Issue](https://github.com/Sc-Softs/CornerstoneSDK/issues) 和 [PR](https://github.com/Sc-Softs/CornerstoneSDK/pulls)，感谢您的贡献！
 
