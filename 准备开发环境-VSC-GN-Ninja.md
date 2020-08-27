@@ -12,7 +12,7 @@
 
 > **注意：**
 >
-> 下载文件名中**不带** `64` 的 tdm-gcc 会使配置更简单。
+> 请下载文件名中**不带** `64` 的 tdm-gcc 版本，否则必须进行一些配置才能使用。
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/tdm-gcc-download.png)
 
