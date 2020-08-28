@@ -1,4 +1,8 @@
-- [首页](https://github.com/Sc-Softs/CornerstoneSDK/wiki/Home)
+Cornerstone SDK 文档
+
+- [简介](https://github.com/Sc-Softs/CornerstoneSDK/wiki)
+
+- [注意事项和版权声明](https://github.com/Sc-Softs/CornerstoneSDK/wiki/注意事项和版权声明)
 
 - [准备开发环境](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境)
 
