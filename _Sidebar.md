@@ -18,7 +18,7 @@
 
   - 使用 CMake（测试中）
 
-- 参考
+- [参考](https://github.com/Sc-Softs/CornerstoneSDK/wiki/参考)
 
   - [枚举](https://github.com/Sc-Softs/CornerstoneSDK/wiki/参考-枚举)
 
