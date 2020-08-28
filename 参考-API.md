@@ -3,7 +3,7 @@
 - **输出日志**
 
 ```cpp
-std::string  OutputLog(const std::string &message, std::int32_t text_color = 32768, std::int32_t background_color = 16777215);
+std::string OutputLog(const std::string &message, std::int32_t text_color = 32768, std::int32_t background_color = 16777215);
 ```
 
 |**参数**||
@@ -17,7 +17,7 @@ std::string  OutputLog(const std::string &message, std::int32_t text_color = 327
 - **发送好友消息**
 
 ```cpp
-std::string  SendFriendMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &content, std::int64_t &random, std::int32_t &req);
+std::string SendFriendMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &content, std::int64_t &random, std::int32_t &req);
 ```
 
 |**参数**||
@@ -37,7 +37,7 @@ std::string  SendFriendMessage(std::int64_t thisQQ, std::int64_t friendQQ, const
 - **发送好友消息（若要撤回消息请使用另一重载）**
 
 ```cpp
-std::string  SendFriendMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &content);
+std::string SendFriendMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &content);
 ```
 
 |**参数**||
@@ -55,7 +55,7 @@ std::string  SendFriendMessage(std::int64_t thisQQ, std::int64_t friendQQ, const
 - **发送群消息**
 
 ```cpp
-std::string  SendGroupMessage(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &content, bool anonymous = false);
+std::string SendGroupMessage(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &content, bool anonymous = false);
 ```
 
 |**参数**||
@@ -70,7 +70,7 @@ std::string  SendGroupMessage(std::int64_t thisQQ, std::int64_t groupQQ, const s
 - **发送群临时消息**
 
 ```cpp
-std::string  SendGroupTemporaryMessage(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, const std::string &content, std::int64_t &random, std::int32_t &req);
+std::string SendGroupTemporaryMessage(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, const std::string &content, std::int64_t &random, std::int32_t &req);
 ```
 
 |**参数**||
@@ -91,7 +91,7 @@ std::string  SendGroupTemporaryMessage(std::int64_t thisQQ, std::int64_t groupQQ
 - **发送群临时消息（若要撤回消息请使用另一重载）**
 
 ```cpp
-std::string  SendGroupTemporaryMessage(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, const std::string &content);
+std::string SendGroupTemporaryMessage(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, const std::string &content);
 ```
 
 |**参数**||
@@ -110,7 +110,7 @@ std::string  SendGroupTemporaryMessage(std::int64_t thisQQ, std::int64_t groupQQ
 - **添加好友**
 
 ```cpp
-std::string  AddFriend(std::int64_t thisQQ, std::int64_t otherQQ, const std::string &verification, const std::string &comment);
+std::string AddFriend(std::int64_t thisQQ, std::int64_t otherQQ, const std::string &verification, const std::string &comment);
 ```
 
 |**参数**||
@@ -125,7 +125,7 @@ std::string  AddFriend(std::int64_t thisQQ, std::int64_t otherQQ, const std::str
 - **添加群（你在群内或需要付费入群也会直接发送验证消息）**
 
 ```cpp
-std::string  AddGroup(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &verification);
+std::string AddGroup(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &verification);
 ```
 
 |**参数**||
@@ -139,7 +139,7 @@ std::string  AddGroup(std::int64_t thisQQ, std::int64_t groupQQ, const std::stri
 - **删除好友**
 
 ```cpp
-std::string  RemoveFriend(std::int64_t thisQQ, std::int64_t otherQQ);
+std::string RemoveFriend(std::int64_t thisQQ, std::int64_t otherQQ);
 ```
 
 |**参数**||
@@ -152,7 +152,7 @@ std::string  RemoveFriend(std::int64_t thisQQ, std::int64_t otherQQ);
 - **设置屏蔽好友**
 
 ```cpp
-std::string  SetBlockFriend(std::int64_t thisQQ, std::int64_t otherQQ, bool is_blocked);
+std::string SetBlockFriend(std::int64_t thisQQ, std::int64_t otherQQ, bool is_blocked);
 ```
 
 |**参数**||
@@ -166,7 +166,7 @@ std::string  SetBlockFriend(std::int64_t thisQQ, std::int64_t otherQQ, bool is_b
 - **设置特别关心好友**
 
 ```cpp
-std::string  SetSpecialFriend(std::int64_t thisQQ, std::int64_t otherQQ, bool is_special);
+std::string SetSpecialFriend(std::int64_t thisQQ, std::int64_t otherQQ, bool is_special);
 ```
 
 |**参数**||
@@ -180,7 +180,7 @@ std::string  SetSpecialFriend(std::int64_t thisQQ, std::int64_t otherQQ, bool is
 - **发送好友JSON消息**
 
 ```cpp
-std::string  SendFriendJSONMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &json_content, std::int64_t &random, std::int32_t &req);
+std::string SendFriendJSONMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &json_content, std::int64_t &random, std::int32_t &req);
 ```
 
 |**参数**||
@@ -200,7 +200,7 @@ std::string  SendFriendJSONMessage(std::int64_t thisQQ, std::int64_t friendQQ, c
 - **发送好友JSON消息（若要撤回消息请使用另一重载）**
 
 ```cpp
-std::string  SendFriendJSONMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &json_content);
+std::string SendFriendJSONMessage(std::int64_t thisQQ, std::int64_t friendQQ, const std::string &json_content);
 ```
 
 |**参数**||
@@ -218,7 +218,7 @@ std::string  SendFriendJSONMessage(std::int64_t thisQQ, std::int64_t friendQQ, c
 - **发送群JSON消息**
 
 ```cpp
-std::string  SendGroupJSONMessage(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &json_content, bool anonymous = false);
+std::string SendGroupJSONMessage(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &json_content, bool anonymous = false);
 ```
 
 |**参数**||
@@ -233,7 +233,7 @@ std::string  SendGroupJSONMessage(std::int64_t thisQQ, std::int64_t groupQQ, con
 - **上传好友图片**
 
 ```cpp
-std::string  UploadFriendImage(std::int64_t thisQQ, std::int64_t friendQQ, const std::uint8_t *picture, size_t length, bool is_flash);
+std::string UploadFriendImage(std::int64_t thisQQ, std::int64_t friendQQ, const std::uint8_t *picture, size_t length, bool is_flash);
 ```
 
 |**参数**||
@@ -252,7 +252,7 @@ std::string  UploadFriendImage(std::int64_t thisQQ, std::int64_t friendQQ, const
 - **上传群图片**
 
 ```cpp
-std::string  UploadGroupImage(std::int64_t thisQQ, std::int64_t groupQQ, const std::uint8_t *picture, size_t size, bool is_flash);
+std::string UploadGroupImage(std::int64_t thisQQ, std::int64_t groupQQ, const std::uint8_t *picture, size_t size, bool is_flash);
 ```
 
 |**参数**||
@@ -271,7 +271,7 @@ std::string  UploadGroupImage(std::int64_t thisQQ, std::int64_t groupQQ, const s
 - **上传好友语音**
 
 ```cpp
-std::string  UploadFriendAudio(std::int64_t thisQQ, std::int64_t friendQQ, const std::uint8_t *audio, size_t size, AudioTypeEnum audio_type = AudioTypeEnum::Normal, const std::string &audio_text = "");
+std::string UploadFriendAudio(std::int64_t thisQQ, std::int64_t friendQQ, const std::uint8_t *audio, size_t size, AudioTypeEnum audio_type = AudioTypeEnum::Normal, const std::string &audio_text = "");
 ```
 
 |**参数**||
@@ -291,7 +291,7 @@ std::string  UploadFriendAudio(std::int64_t thisQQ, std::int64_t friendQQ, const
 - **上传群语音**
 
 ```cpp
-std::string  UploadGroupAudio(std::int64_t thisQQ, std::int64_t groupQQ, const std::uint8_t *audio, size_t size, AudioTypeEnum audio_type = AudioTypeEnum::Normal, const std::string &audio_text = "");
+std::string UploadGroupAudio(std::int64_t thisQQ, std::int64_t groupQQ, const std::uint8_t *audio, size_t size, AudioTypeEnum audio_type = AudioTypeEnum::Normal, const std::string &audio_text = "");
 ```
 
 |**参数**||
@@ -311,7 +311,7 @@ std::string  UploadGroupAudio(std::int64_t thisQQ, std::int64_t groupQQ, const s
 - **上传头像**
 
 ```cpp
-std::string  UploadAvatar(std::int64_t thisQQ, const std::uint8_t *picture, size_t size);
+std::string UploadAvatar(std::int64_t thisQQ, const std::uint8_t *picture, size_t size);
 ```
 
 |**参数**||
@@ -349,7 +349,7 @@ const std::uint8_t * SilkEncode(const std::string &audio_file_path);
 - **设置群名片**
 
 ```cpp
-std::string  SetGroupNickname(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, const std::string &nickname);
+std::string SetGroupNickname(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, const std::string &nickname);
 ```
 
 |**参数**||
@@ -364,7 +364,7 @@ std::string  SetGroupNickname(std::int64_t thisQQ, std::int64_t groupQQ, std::in
 - **从缓存获取昵称**
 
 ```cpp
-std::string  GetNameFromCache(std::int64_t otherQQ);
+std::string GetNameFromCache(std::int64_t otherQQ);
 ```
 
 |**参数**||
@@ -380,7 +380,7 @@ std::string  GetNameFromCache(std::int64_t otherQQ);
 - **强制获取昵称**
 
 ```cpp
-std::string  GetNameForce(std::int64_t otherQQ);
+std::string GetNameForce(std::int64_t otherQQ);
 ```
 
 |**参数**||
@@ -396,7 +396,7 @@ std::string  GetNameForce(std::int64_t otherQQ);
 - **从缓存获取群名（如果是框架QQ没加的群，[查询群信息]后也会记录缓存）**
 
 ```cpp
-std::string  GetGroupNameFromCache(std::int64_t groupQQ);
+std::string GetGroupNameFromCache(std::int64_t groupQQ);
 ```
 
 |**参数**||
@@ -412,7 +412,7 @@ std::string  GetGroupNameFromCache(std::int64_t groupQQ);
 - **获取SKey**
 
 ```cpp
-std::string  GetSKey(std::int64_t thisQQ);
+std::string GetSKey(std::int64_t thisQQ);
 ```
 
 |**参数**||
@@ -428,7 +428,7 @@ std::string  GetSKey(std::int64_t thisQQ);
 - **获取PSKey**
 
 ```cpp
-std::string  GetPSKey(std::int64_t thisQQ, const std::string &domain);
+std::string GetPSKey(std::int64_t thisQQ, const std::string &domain);
 ```
 
 |**参数**||
@@ -445,7 +445,7 @@ std::string  GetPSKey(std::int64_t thisQQ, const std::string &domain);
 - **获取ClientKey**
 
 ```cpp
-std::string  GetClientKey(std::int64_t thisQQ);
+std::string GetClientKey(std::int64_t thisQQ);
 ```
 
 |**参数**||
@@ -461,7 +461,7 @@ std::string  GetClientKey(std::int64_t thisQQ);
 - **获取框架QQ**
 
 ```cpp
-std::string  GetThisQQ();
+std::string GetThisQQ();
 ```
 
 ## GetFriendList
@@ -469,7 +469,7 @@ std::string  GetThisQQ();
 - **获取好友列表**
 
 ```cpp
-size_t  GetFriendList(std::int64_t thisQQ, std::vector<FriendInformation> &friend_list);
+size_t GetFriendList(std::int64_t thisQQ, std::vector<FriendInformation> &friend_list);
 ```
 
 |**参数**||
@@ -486,7 +486,7 @@ size_t  GetFriendList(std::int64_t thisQQ, std::vector<FriendInformation> &frien
 - **获取群列表**
 
 ```cpp
-size_t  GetGroupList(std::int64_t thisQQ, std::vector<GroupInformation> &group_list);
+size_t GetGroupList(std::int64_t thisQQ, std::vector<GroupInformation> &group_list);
 ```
 
 |**参数**||
@@ -503,7 +503,7 @@ size_t  GetGroupList(std::int64_t thisQQ, std::vector<GroupInformation> &group_l
 - **获取群成员列表**
 
 ```cpp
-std::int32_t  GetGroupMemberList(std::int64_t thisQQ, std::int64_t groupQQ, std::vector<GroupMemberInformation> &group_member_list);
+std::int32_t GetGroupMemberList(std::int64_t thisQQ, std::int64_t groupQQ, std::vector<GroupMemberInformation> &group_member_list);
 ```
 
 |**参数**||
@@ -521,7 +521,7 @@ std::int32_t  GetGroupMemberList(std::int64_t thisQQ, std::int64_t groupQQ, std:
 - **设置管理员**
 
 ```cpp
-bool  SetAdministrator(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, bool is_administrator);
+bool SetAdministrator(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, bool is_administrator);
 ```
 
 |**参数**||
@@ -540,7 +540,7 @@ bool  SetAdministrator(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t o
 - **获取管理层列表**
 
 ```cpp
-std::string  GetAdministratorList(std::int64_t thisQQ, std::int64_t groupQQ);
+std::string GetAdministratorList(std::int64_t thisQQ, std::int64_t groupQQ);
 ```
 
 |**参数**||
@@ -557,7 +557,7 @@ std::string  GetAdministratorList(std::int64_t thisQQ, std::int64_t groupQQ);
 - **获取群名片**
 
 ```cpp
-std::string  GetGroupNickname(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ);
+std::string GetGroupNickname(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ);
 ```
 
 |**参数**||
@@ -575,7 +575,7 @@ std::string  GetGroupNickname(std::int64_t thisQQ, std::int64_t groupQQ, std::in
 - **获取个性签名**
 
 ```cpp
-std::string  GetSignature(std::int64_t thisQQ, std::int64_t otherQQ);
+std::string GetSignature(std::int64_t thisQQ, std::int64_t otherQQ);
 ```
 
 |**参数**||
@@ -592,7 +592,7 @@ std::string  GetSignature(std::int64_t thisQQ, std::int64_t otherQQ);
 - **修改昵称**
 
 ```cpp
-bool  SetName(std::int64_t thisQQ, const std::string &name);
+bool SetName(std::int64_t thisQQ, const std::string &name);
 ```
 
 |**参数**||
@@ -609,7 +609,7 @@ bool  SetName(std::int64_t thisQQ, const std::string &name);
 - **修改个性签名**
 
 ```cpp
-bool  SetSignature(std::int64_t thisQQ, const std::string &signature, const std::string &location = "");
+bool SetSignature(std::int64_t thisQQ, const std::string &signature, const std::string &location = "");
 ```
 
 |**参数**||
@@ -627,7 +627,7 @@ bool  SetSignature(std::int64_t thisQQ, const std::string &signature, const std:
 - **删除群成员**
 
 ```cpp
-bool  RemoveGroupMember(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, bool is_verification_refused);
+bool RemoveGroupMember(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, bool is_verification_refused);
 ```
 
 |**参数**||
@@ -646,7 +646,7 @@ bool  RemoveGroupMember(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t 
 - **禁言群成员**
 
 ```cpp
-bool  ShutUpGroupMember(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, std::int32_t time);
+bool ShutUpGroupMember(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, std::int32_t time);
 ```
 
 |**参数**||
@@ -665,7 +665,7 @@ bool  ShutUpGroupMember(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t 
 - **退群**
 
 ```cpp
-bool  QuitGroup(std::int64_t thisQQ, std::int64_t groupQQ);
+bool QuitGroup(std::int64_t thisQQ, std::int64_t groupQQ);
 ```
 
 |**参数**||
@@ -682,7 +682,7 @@ bool  QuitGroup(std::int64_t thisQQ, std::int64_t groupQQ);
 - **解散群**
 
 ```cpp
-bool  DissolveGroup(std::int64_t thisQQ, std::int64_t groupQQ);
+bool DissolveGroup(std::int64_t thisQQ, std::int64_t groupQQ);
 ```
 
 |**参数**||
@@ -699,7 +699,7 @@ bool  DissolveGroup(std::int64_t thisQQ, std::int64_t groupQQ);
 - **上传群头像**
 
 ```cpp
-bool  UploadGroupAvatar(std::int64_t thisQQ, std::int64_t groupQQ, const std::uint8_t *picture);
+bool UploadGroupAvatar(std::int64_t thisQQ, std::int64_t groupQQ, const std::uint8_t *picture);
 ```
 
 |**参数**||
@@ -717,7 +717,7 @@ bool  UploadGroupAvatar(std::int64_t thisQQ, std::int64_t groupQQ, const std::ui
 - **全员禁言**
 
 ```cpp
-bool  ShutUpAll(std::int64_t thisQQ, std::int64_t groupQQ, bool is_shut_up_all);
+bool ShutUpAll(std::int64_t thisQQ, std::int64_t groupQQ, bool is_shut_up_all);
 ```
 
 |**参数**||
@@ -735,7 +735,7 @@ bool  ShutUpAll(std::int64_t thisQQ, std::int64_t groupQQ, bool is_shut_up_all);
 - **群权限_发起新的群聊**
 
 ```cpp
-bool  GroupPermission_CreateGroup(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_CreateGroup(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -753,7 +753,7 @@ bool  GroupPermission_CreateGroup(std::int64_t thisQQ, std::int64_t groupQQ, boo
 - **群权限_发起临时会话**
 
 ```cpp
-bool  GroupPermission_CreateTemporaryConversation(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_CreateTemporaryConversation(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -771,7 +771,7 @@ bool  GroupPermission_CreateTemporaryConversation(std::int64_t thisQQ, std::int6
 - **群权限_上传文件**
 
 ```cpp
-bool  GroupPermission_UploadFile(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_UploadFile(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -789,7 +789,7 @@ bool  GroupPermission_UploadFile(std::int64_t thisQQ, std::int64_t groupQQ, bool
 - **群权限_上传相册**
 
 ```cpp
-bool  GroupPermission_UploadPicture(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_UploadPicture(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -807,7 +807,7 @@ bool  GroupPermission_UploadPicture(std::int64_t thisQQ, std::int64_t groupQQ, b
 - **群权限_邀请好友加群**
 
 ```cpp
-bool  GroupPermission_InviteFriend(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_InviteFriend(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -825,7 +825,7 @@ bool  GroupPermission_InviteFriend(std::int64_t thisQQ, std::int64_t groupQQ, bo
 - **群权限_匿名聊天**
 
 ```cpp
-bool  GroupPermission_Anonymous(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_Anonymous(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -843,7 +843,7 @@ bool  GroupPermission_Anonymous(std::int64_t thisQQ, std::int64_t groupQQ, bool 
 - **群权限_坦白说**
 
 ```cpp
-bool  GroupPermission_ChatFrankly(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_ChatFrankly(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -861,7 +861,7 @@ bool  GroupPermission_ChatFrankly(std::int64_t thisQQ, std::int64_t groupQQ, boo
 - **群权限_新成员查看历史消息**
 
 ```cpp
-bool  GroupPermission_NewMemberReadChatHistory(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
+bool GroupPermission_NewMemberReadChatHistory(std::int64_t thisQQ, std::int64_t groupQQ, bool is_allowed);
 ```
 
 |**参数**||
@@ -879,7 +879,7 @@ bool  GroupPermission_NewMemberReadChatHistory(std::int64_t thisQQ, std::int64_t
 - **群权限_邀请方式设置**
 
 ```cpp
-bool  GroupPermission_SetInviteMethod(std::int64_t thisQQ, std::int64_t groupQQ, std::int32_t method);
+bool GroupPermission_SetInviteMethod(std::int64_t thisQQ, std::int64_t groupQQ, std::int32_t method);
 ```
 
 |**参数**||
@@ -897,7 +897,7 @@ bool  GroupPermission_SetInviteMethod(std::int64_t thisQQ, std::int64_t groupQQ,
 - **撤回消息_群聊 在群消息事件中使用，能收到并撤回自己发的消息**
 
 ```cpp
-bool  Undo_Group(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t message_random, std::int32_t message_req);
+bool Undo_Group(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t message_random, std::int32_t message_req);
 ```
 
 |**参数**||
@@ -916,7 +916,7 @@ bool  Undo_Group(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t message
 - **撤回消息_私聊本身 用于撤回自己发的消息，其他设备的个人消息通知也可以撤回**
 
 ```cpp
-bool  Undo_Private(std::int64_t thisQQ, std::int64_t otherQQ, std::int64_t from_random, std::int32_t from_req, std::int32_t time);
+bool Undo_Private(std::int64_t thisQQ, std::int64_t otherQQ, std::int64_t from_random, std::int32_t from_req, std::int32_t time);
 ```
 
 |**参数**||
@@ -936,7 +936,7 @@ bool  Undo_Private(std::int64_t thisQQ, std::int64_t otherQQ, std::int64_t from_
 - **设置位置共享（开启后需要上报位置，大约3s上报一次，否则会自动关闭）**
 
 ```cpp
-bool  SetLocationShare(std::int64_t thisQQ, std::int64_t groupQQ, double Longitude, double Latitude, bool is_enabled);
+bool SetLocationShare(std::int64_t thisQQ, std::int64_t groupQQ, double Longitude, double Latitude, bool is_enabled);
 ```
 
 |**参数**||
@@ -956,7 +956,7 @@ bool  SetLocationShare(std::int64_t thisQQ, std::int64_t groupQQ, double Longitu
 - **上报当前位置（大约3s上报一次，不得过快）**
 
 ```cpp
-bool  ReportCurrent(std::int64_t thisQQ, std::int64_t groupQQ, double Longitude, double Latitude);
+bool ReportCurrent(std::int64_t thisQQ, std::int64_t groupQQ, double Longitude, double Latitude);
 ```
 
 |**参数**||
@@ -975,7 +975,7 @@ bool  ReportCurrent(std::int64_t thisQQ, std::int64_t groupQQ, double Longitude,
 - **是否被禁言**
 
 ```cpp
-std::int64_t  IsShuttedUp(std::int64_t thisQQ, std::int64_t groupQQ);
+std::int64_t IsShuttedUp(std::int64_t thisQQ, std::int64_t groupQQ);
 ```
 
 |**参数**||
@@ -992,7 +992,7 @@ std::int64_t  IsShuttedUp(std::int64_t thisQQ, std::int64_t groupQQ);
 - **处理群验证事件 在群验证事件下使用，无权限时不执行**
 
 ```cpp
-void  ProcessGroupVerificationEvent(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t triggerQQ, std::int64_t message_seq, GroupVerificationOperateEnum operate_type, std::int32_t event_type, const std::string &refuse_reason = "");
+void ProcessGroupVerificationEvent(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t triggerQQ, std::int64_t message_seq, GroupVerificationOperateEnum operate_type, std::int32_t event_type, const std::string &refuse_reason = "");
 ```
 
 |**参数**||
@@ -1010,7 +1010,7 @@ void  ProcessGroupVerificationEvent(std::int64_t thisQQ, std::int64_t source_gro
 - **处理好友验证事件 在好友验证事件下使用，无权限时不执行**
 
 ```cpp
-void  ProcessFriendVerificationEvent(std::int64_t thisQQ, std::int64_t triggerQQ, std::int64_t message_seq, FriendVerificationOperateEnum operate_type);
+void ProcessFriendVerificationEvent(std::int64_t thisQQ, std::int64_t triggerQQ, std::int64_t message_seq, FriendVerificationOperateEnum operate_type);
 ```
 
 |**参数**||
@@ -1025,7 +1025,7 @@ void  ProcessFriendVerificationEvent(std::int64_t thisQQ, std::int64_t triggerQQ
 - **查看转发聊天记录内容 私聊消息也可以使用此命令解析，无权限时不执行**
 
 ```cpp
-void  ReadForwardedChatHistory(std::int64_t thisQQ, const std::string &resID, std::vector<GroupMessageData> &message_content);
+void ReadForwardedChatHistory(std::int64_t thisQQ, const std::string &resID, std::vector<GroupMessageData> &message_content);
 ```
 
 |**参数**||
@@ -1039,7 +1039,7 @@ void  ReadForwardedChatHistory(std::int64_t thisQQ, const std::string &resID, st
 - **上传群文件 本命令为耗时操作，请另开线程执行，本命令不支持上百mb的文件，无权限时不执行**
 
 ```cpp
-std::string  UploadGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &path, const std::string &folder = "");
+std::string UploadGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &path, const std::string &folder = "");
 ```
 
 |**参数**||
@@ -1054,7 +1054,7 @@ std::string  UploadGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const st
 - **创建群文件夹**
 
 ```cpp
-std::string  CreateGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &folder);
+std::string CreateGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &folder);
 ```
 
 |**参数**||
@@ -1068,7 +1068,7 @@ std::string  CreateGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const 
 - **重命名群文件夹**
 
 ```cpp
-std::string  RenameGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &old_folder, const std::string &new_folder);
+std::string RenameGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &old_folder, const std::string &new_folder);
 ```
 
 |**参数**||
@@ -1087,7 +1087,7 @@ std::string  RenameGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const 
 - **删除群文件夹**
 
 ```cpp
-std::string  DeleteGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &folder);
+std::string DeleteGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &folder);
 ```
 
 |**参数**||
@@ -1101,7 +1101,7 @@ std::string  DeleteGroupFolder(std::int64_t thisQQ, std::int64_t groupQQ, const 
 - **删除群文件**
 
 ```cpp
-std::string  DeleteGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &file_id, const std::string &folder);
+std::string DeleteGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &file_id, const std::string &folder);
 ```
 
 |**参数**||
@@ -1116,7 +1116,7 @@ std::string  DeleteGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const st
 - **移动群文件**
 
 ```cpp
-std::string  MoveGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &file_id, const std::string &old_folder, const std::string &new_folder);
+std::string MoveGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &file_id, const std::string &old_folder, const std::string &new_folder);
 ```
 
 |**参数**||
@@ -1132,7 +1132,7 @@ std::string  MoveGroupFile(std::int64_t thisQQ, std::int64_t groupQQ, const std:
 - **取群文件列表**
 
 ```cpp
-std::string  GetGroupFileList(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &folder, std::vector<GroupFileInformation> &group_file_list);
+std::string GetGroupFileList(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &folder, std::vector<GroupFileInformation> &group_file_list);
 ```
 
 |**参数**||
@@ -1147,7 +1147,7 @@ std::string  GetGroupFileList(std::int64_t thisQQ, std::int64_t groupQQ, const s
 - **保存文件到微云**
 
 ```cpp
-std::string  SaveFileToWeiYun(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &file_id, const std::string &folder);
+std::string SaveFileToWeiYun(std::int64_t thisQQ, std::int64_t groupQQ, const std::string &file_id, const std::string &folder);
 ```
 
 |**参数**||
@@ -1161,7 +1161,7 @@ std::string  SaveFileToWeiYun(std::int64_t thisQQ, std::int64_t groupQQ, const s
 - **设置在线状态**
 
 ```cpp
-bool  SetStatus(std::int64_t thisQQ, StatusTypeEnum main, StatusOnlineTypeEnum sun = StatusOnlineTypeEnum::Normal, std::int32_t battery = 0);
+bool SetStatus(std::int64_t thisQQ, StatusTypeEnum main, StatusOnlineTypeEnum sun = StatusOnlineTypeEnum::Normal, std::int32_t battery = 0);
 ```
 
 |**参数**||
@@ -1180,7 +1180,7 @@ bool  SetStatus(std::int64_t thisQQ, StatusTypeEnum main, StatusOnlineTypeEnum s
 - **判断某api是否有权限**
 
 ```cpp
-bool  CheckPermission(PermissionEnum permission);
+bool CheckPermission(PermissionEnum permission);
 ```
 
 |**参数**||
@@ -1192,7 +1192,7 @@ bool  CheckPermission(PermissionEnum permission);
 - **判断某api是否有权限**
 
 ```cpp
-bool  CheckPermission(const std::string &permission);
+bool CheckPermission(const std::string &permission);
 ```
 
 |**参数**||
@@ -1204,7 +1204,7 @@ bool  CheckPermission(const std::string &permission);
 - **重载自身 [暂时无效，请勿调用]没有权限限制，请勿将新的插件文件下载至plugin文件夹，请确保新旧文件appname一致**
 
 ```cpp
-void  ReloadPlugin(const std::string &new_file_path = "");
+void ReloadPlugin(const std::string &new_file_path = "");
 ```
 
 |**参数**||
@@ -1216,7 +1216,7 @@ void  ReloadPlugin(const std::string &new_file_path = "");
 - **获取插件数据目录 没有权限限制，建议将设置文件之类的都写这里面**
 
 ```cpp
-std::string  GetPluginDataDirectory();
+std::string GetPluginDataDirectory();
 ```
 
 |**返回值**|
@@ -1228,7 +1228,7 @@ std::string  GetPluginDataDirectory();
 - **QQ点赞 注意，非好友情况下进行点赞时返回成功，但不一定真正点上了**
 
 ```cpp
-std::string  QQLike(std::int64_t thisQQ, std::int64_t otherQQ);
+std::string QQLike(std::int64_t thisQQ, std::int64_t otherQQ);
 ```
 
 |**参数**||
@@ -1241,7 +1241,7 @@ std::string  QQLike(std::int64_t thisQQ, std::int64_t otherQQ);
 - **获取图片下载地址**
 
 ```cpp
-std::string  GetImageDownloadLink(const std::string &image_code, std::int64_t thisQQ = 0, std::int64_t groupQQ = 0);
+std::string GetImageDownloadLink(const std::string &image_code, std::int64_t thisQQ = 0, std::int64_t groupQQ = 0);
 ```
 
 |**参数**||
@@ -1255,7 +1255,7 @@ std::string  GetImageDownloadLink(const std::string &image_code, std::int64_t th
 - **查询好友信息**
 
 ```cpp
-bool  GetFriendInformation(std::int64_t thisQQ, std::int64_t otherQQ, FriendInformation &data);
+bool GetFriendInformation(std::int64_t thisQQ, std::int64_t otherQQ, FriendInformation &data);
 ```
 
 |**参数**||
@@ -1273,7 +1273,7 @@ bool  GetFriendInformation(std::int64_t thisQQ, std::int64_t otherQQ, FriendInfo
 - **查询群信息**
 
 ```cpp
-bool  GetGroupInformation(std::int64_t thisQQ, std::int64_t groupQQ, GroupCardInformation &data);
+bool GetGroupInformation(std::int64_t thisQQ, std::int64_t groupQQ, GroupCardInformation &data);
 ```
 
 |**参数**||
@@ -1287,7 +1287,7 @@ bool  GetGroupInformation(std::int64_t thisQQ, std::int64_t groupQQ, GroupCardIn
 - **框架重启**
 
 ```cpp
-void  Reboot();
+void Reboot();
 ```
 
 |**返回值**|
@@ -1299,7 +1299,7 @@ void  Reboot();
 - **转发群文件至群**
 
 ```cpp
-bool  ForwardGroupFileToGroup(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t target_groupQQ, const std::string &fileID);
+bool ForwardGroupFileToGroup(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t target_groupQQ, const std::string &fileID);
 ```
 
 |**参数**||
@@ -1318,7 +1318,7 @@ bool  ForwardGroupFileToGroup(std::int64_t thisQQ, std::int64_t source_groupQQ, 
 - **转发群文件至好友**
 
 ```cpp
-bool  ForwardGroupFileToFriend(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t otherQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size, std::int32_t &req, std::int64_t &random, std::int32_t &time);
+bool ForwardGroupFileToFriend(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t otherQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size, std::int32_t &req, std::int64_t &random, std::int32_t &time);
 ```
 
 |**参数**||
@@ -1342,7 +1342,7 @@ bool  ForwardGroupFileToFriend(std::int64_t thisQQ, std::int64_t source_groupQQ,
 - **转发群文件至好友（若要撤回消息请使用另一重载）**
 
 ```cpp
-bool  ForwardGroupFileToFriend(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t otherQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size);
+bool ForwardGroupFileToFriend(std::int64_t thisQQ, std::int64_t source_groupQQ, std::int64_t otherQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size);
 ```
 
 |**参数**||
@@ -1363,7 +1363,7 @@ bool  ForwardGroupFileToFriend(std::int64_t thisQQ, std::int64_t source_groupQQ,
 - **转发好友文件至好友**
 
 ```cpp
-bool  ForwardFriendFileToFriend(std::int64_t thisQQ, std::int64_t sourceQQ, std::int64_t targetQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size, std::int32_t &req, std::int64_t &random, std::int32_t &time);
+bool ForwardFriendFileToFriend(std::int64_t thisQQ, std::int64_t sourceQQ, std::int64_t targetQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size, std::int32_t &req, std::int64_t &random, std::int32_t &time);
 ```
 
 |**参数**||
@@ -1387,7 +1387,7 @@ bool  ForwardFriendFileToFriend(std::int64_t thisQQ, std::int64_t sourceQQ, std:
 - **转发好友文件至好友（若要撤回消息请使用另一重载）**
 
 ```cpp
-bool  ForwardFriendFileToFriend(std::int64_t thisQQ, std::int64_t sourceQQ, std::int64_t targetQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size);
+bool ForwardFriendFileToFriend(std::int64_t thisQQ, std::int64_t sourceQQ, std::int64_t targetQQ, const std::string &fileID, const std::string &file_name, std::int64_t file_size);
 ```
 
 |**参数**||
@@ -1408,7 +1408,7 @@ bool  ForwardFriendFileToFriend(std::int64_t thisQQ, std::int64_t sourceQQ, std:
 - **设置群消息接收**
 
 ```cpp
-bool  SetGroupMessageReceive(std::int64_t thisQQ, std::int64_t groupQQ, std::int32_t set_type);
+bool SetGroupMessageReceive(std::int64_t thisQQ, std::int64_t groupQQ, std::int32_t set_type);
 ```
 
 |**参数**||
@@ -1426,7 +1426,7 @@ bool  SetGroupMessageReceive(std::int64_t thisQQ, std::int64_t groupQQ, std::int
 - **发送免费礼物（绕过广告）**
 
 ```cpp
-std::string  SendFreeGift(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, FreeGiftEnum gift);
+std::string SendFreeGift(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, FreeGiftEnum gift);
 ```
 
 |**参数**||
@@ -1441,7 +1441,7 @@ std::string  SendFreeGift(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_
 - **获取好友在线状态**
 
 ```cpp
-std::string  GetFriendStatus(std::int64_t thisQQ, std::int64_t otherQQ);
+std::string GetFriendStatus(std::int64_t thisQQ, std::int64_t otherQQ);
 ```
 
 |**参数**||
@@ -1458,7 +1458,7 @@ std::string  GetFriendStatus(std::int64_t thisQQ, std::int64_t otherQQ);
 - **获取QQ钱包个人信息**
 
 ```cpp
-std::string  GetQQWalletPersonalInformation(std::int64_t thisQQ, QQWalletInformation &data);
+std::string GetQQWalletPersonalInformation(std::int64_t thisQQ, QQWalletInformation &data);
 ```
 
 |**参数**||
@@ -1475,7 +1475,7 @@ std::string  GetQQWalletPersonalInformation(std::int64_t thisQQ, QQWalletInforma
 - **获取订单详情**
 
 ```cpp
-std::string  GetOrderDetail(std::int64_t thisQQ, const std::string &orderID, OrderDetail &data);
+std::string GetOrderDetail(std::int64_t thisQQ, const std::string &orderID, OrderDetail &data);
 ```
 
 |**参数**||
@@ -1493,7 +1493,7 @@ std::string  GetOrderDetail(std::int64_t thisQQ, const std::string &orderID, Ord
 - **提交支付验证码**
 
 ```cpp
-std::string  SubmitPaymentCaptcha(std::int64_t thisQQ, CaptchaInformation *captcha_information, const std::string &captcha, const std::string &payment_password);
+std::string SubmitPaymentCaptcha(std::int64_t thisQQ, CaptchaInformation *captcha_information, const std::string &captcha, const std::string &payment_password);
 ```
 
 |**参数**||
@@ -1512,7 +1512,7 @@ std::string  SubmitPaymentCaptcha(std::int64_t thisQQ, CaptchaInformation *captc
 - **分享音乐**
 
 ```cpp
-bool  ShareMusic(std::int64_t thisQQ, std::int64_t otherQQ, const std::string &music_name, const std::string &artist_name, const std::string &redirect_link, const std::string &cover_link, const std::string &file_path, std::int32_t app_type = 0, std::int32_t share_type = 0);
+bool ShareMusic(std::int64_t thisQQ, std::int64_t otherQQ, const std::string &music_name, const std::string &artist_name, const std::string &redirect_link, const std::string &cover_link, const std::string &file_path, std::int32_t app_type = 0, std::int32_t share_type = 0);
 ```
 
 |**参数**||
@@ -1536,7 +1536,7 @@ bool  ShareMusic(std::int64_t thisQQ, std::int64_t otherQQ, const std::string &m
 - **更改群聊消息内容（使用此命令可以更改当前群聊消息内容，并使更改后的内容投递给之后的插件）**
 
 ```cpp
-bool  ModifyGroupMessageContent(std::int32_t data_pointer, const std::string &new_message_content);
+bool ModifyGroupMessageContent(std::int32_t data_pointer, const std::string &new_message_content);
 ```
 
 |**参数**||
@@ -1553,7 +1553,7 @@ bool  ModifyGroupMessageContent(std::int32_t data_pointer, const std::string &ne
 - **更改私聊消息内容（使用此命令可以更改当前私聊消息内容，并使更改后的内容投递给之后的插件）**
 
 ```cpp
-bool  ModifyPrivateMessageContent(std::int32_t data_pointer, const std::string &new_message_content);
+bool ModifyPrivateMessageContent(std::int32_t data_pointer, const std::string &new_message_content);
 ```
 
 |**参数**||
@@ -1570,7 +1570,7 @@ bool  ModifyPrivateMessageContent(std::int32_t data_pointer, const std::string &
 - **群聊口令红包**
 
 ```cpp
-std::string  GroupPasswordRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &password, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string GroupPasswordRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &password, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1588,7 +1588,7 @@ std::string  GroupPasswordRedEnvelope(std::int64_t thisQQ, std::int32_t total_nu
 - **群聊拼手气红包**
 
 ```cpp
-std::string  GroupRandomRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &blessing, const std::string &payment_password, std::int32_t card_serial = 0, std::int32_t skinID = 0);
+std::string GroupRandomRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &blessing, const std::string &payment_password, std::int32_t card_serial = 0, std::int32_t skinID = 0);
 ```
 
 |**参数**||
@@ -1607,7 +1607,7 @@ std::string  GroupRandomRedEnvelope(std::int64_t thisQQ, std::int32_t total_numb
 - **群聊普通红包**
 
 ```cpp
-std::string  GroupNormalRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &blessing, const std::string &payment_password, std::int32_t card_serial = 0, std::int32_t skinID = 0);
+std::string GroupNormalRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &blessing, const std::string &payment_password, std::int32_t card_serial = 0, std::int32_t skinID = 0);
 ```
 
 |**参数**||
@@ -1626,7 +1626,7 @@ std::string  GroupNormalRedEnvelope(std::int64_t thisQQ, std::int32_t total_numb
 - **群聊画图红包**
 
 ```cpp
-std::string  GroupDrawRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &question, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string GroupDrawRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &question, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1644,7 +1644,7 @@ std::string  GroupDrawRedEnvelope(std::int64_t thisQQ, std::int32_t total_number
 - **群聊语音红包**
 
 ```cpp
-std::string  GroupAudioRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &audio_password, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string GroupAudioRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &audio_password, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1662,7 +1662,7 @@ std::string  GroupAudioRedEnvelope(std::int64_t thisQQ, std::int32_t total_numbe
 - **群聊接龙红包**
 
 ```cpp
-std::string  GroupFollowRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &follow_content, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string GroupFollowRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &follow_content, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1680,7 +1680,7 @@ std::string  GroupFollowRedEnvelope(std::int64_t thisQQ, std::int32_t total_numb
 - **群聊专属红包**
 
 ```cpp
-std::string  GroupExclusiveRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &otherQQ, const std::string &blessing, const std::string &payment_password = "", std::int32_t card_serial = 0, bool is_equal = false);
+std::string GroupExclusiveRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t groupQQ, const std::string &otherQQ, const std::string &blessing, const std::string &payment_password = "", std::int32_t card_serial = 0, bool is_equal = false);
 ```
 
 |**参数**||
@@ -1700,7 +1700,7 @@ std::string  GroupExclusiveRedEnvelope(std::int64_t thisQQ, std::int32_t total_n
 - **好友口令红包 不支持非好友**
 
 ```cpp
-std::string  FriendPasswordRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &password, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string FriendPasswordRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &password, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1718,7 +1718,7 @@ std::string  FriendPasswordRedEnvelope(std::int64_t thisQQ, std::int32_t total_n
 - **好友普通红包 不支持非好友**
 
 ```cpp
-std::string  FriendNormalRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &blessing, const std::string &payment_password, std::int32_t card_serial = 0, std::int32_t skinID = 0);
+std::string FriendNormalRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &blessing, const std::string &payment_password, std::int32_t card_serial = 0, std::int32_t skinID = 0);
 ```
 
 |**参数**||
@@ -1737,7 +1737,7 @@ std::string  FriendNormalRedEnvelope(std::int64_t thisQQ, std::int32_t total_num
 - **好友画图红包 不支持非好友**
 
 ```cpp
-std::string  FriendDrawRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &question, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string FriendDrawRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &question, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1755,7 +1755,7 @@ std::string  FriendDrawRedEnvelope(std::int64_t thisQQ, std::int32_t total_numbe
 - **好友语音红包 不支持非好友**
 
 ```cpp
-std::string  FriendAudioRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &audio_password, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string FriendAudioRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &audio_password, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1773,7 +1773,7 @@ std::string  FriendAudioRedEnvelope(std::int64_t thisQQ, std::int32_t total_numb
 - **好友接龙红包 不支持非好友**
 
 ```cpp
-std::string  FriendFollowRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &follow_content, const std::string &payment_password, std::int32_t card_serial = 0);
+std::string FriendFollowRedEnvelope(std::int64_t thisQQ, std::int32_t total_number, std::int32_t total_amount, std::int64_t otherQQ, const std::string &follow_content, const std::string &payment_password, std::int32_t card_serial = 0);
 ```
 
 |**参数**||
@@ -1791,7 +1791,7 @@ std::string  FriendFollowRedEnvelope(std::int64_t thisQQ, std::int32_t total_num
 - **设置专属头衔**
 
 ```cpp
-bool  SetExclusiveTitle(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, std::string title);
+bool SetExclusiveTitle(std::int64_t thisQQ, std::int64_t groupQQ, std::int64_t otherQQ, std::string title);
 ```
 
 |**参数**||
