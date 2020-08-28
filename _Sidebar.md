@@ -18,9 +18,15 @@
 
   - 使用 CMake（测试中）
 
-- [枚举参考](https://github.com/Sc-Softs/CornerstoneSDK/wiki/枚举参考)
+- 参考
 
-- [API 和其他函数参考](https://github.com/Sc-Softs/CornerstoneSDK/wiki/函数参考)
+  - [枚举](https://github.com/Sc-Softs/CornerstoneSDK/wiki/参考-枚举)
+
+  - [API](https://github.com/Sc-Softs/CornerstoneSDK/wiki/参考-API)
+
+  - [编码转换和字符转义](https://github.com/Sc-Softs/CornerstoneSDK/wiki/参考-编码转换和字符转义)
+
+  - [其他函数](https://github.com/Sc-Softs/CornerstoneSDK/wiki/参考-其他函数)
 
 ---
 
