@@ -1284,15 +1284,11 @@ bool GetGroupInformation(std::int64_t thisQQ, std::int64_t groupQQ, GroupCardInf
 
 ## Reboot
 
-- **框架重启**
+- **框架重启 有权限限制，建议使用前检查是否具有权限**
 
 ```cpp
 void Reboot();
 ```
-
-|**返回值**|
-|:-|
-|有权限限制，建议使用前检查是否具有权限|
 
 ## ForwardGroupFileToGroup
 
