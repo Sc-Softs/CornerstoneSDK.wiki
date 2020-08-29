@@ -1,10 +1,12 @@
 # 欢迎阅读 Cornerstone SDK 文档！
 
-Cornerstone SDK 是一套针对 [小栗子框架](https://www.xiaolz.cn/) 的面向现代 C++（使用 ISO C++17 标准）的插件开发工具，使用 [MIT License](https://github.com/Sc-Softs/CornerstoneSDK/blob/master/LICENSE) 进行许可，开源免费。Cornerstone SDK 支持 Corn SDK 的大部分功能，使用此 SDK 开发的插件能原生运行在小栗子框架中。Cornerstone SDK 中的部分逻辑借鉴了 Corn SDK，用现代 C++ 实现了 Corn SDK 的大部分功能，也在 Corn SDK 的基础上进行了大量的创新。
+Cornerstone SDK 是一套针对 [小栗子框架](https://www.xiaolz.cn/) 的面向现代 C++（使用 ISO C++17 标准）的插件开发工具，使用 [MIT License](https://github.com/Sc-Softs/CornerstoneSDK/blob/master/LICENSE) 进行许可，开源免费。Cornerstone SDK 支持 Corn SDK 的大部分功能，使用此 SDK 开发的插件能原生运行在小栗子框架中。Cornerstone SDK 中的部分逻辑借鉴了 Corn SDK，用现代 C++ 实现了 Corn SDK 的大部分功能，也在 Corn SDK 的基础上进行了大量的创新。此 SDK 可能存在漏洞，请您谅解。我们也欢迎任何形式的贡献。这份文档中的 `SDK` 除非有特别说明否则都指代 `Cornerstone SDK`（此 SDK）。
 
 ### **请在不违反相关法律法规的前提下使用此 SDK！**
 
-此 SDK 可能存在漏洞，请您谅解。我们也欢迎任何形式的贡献。 使用 Cornerstone SDK 开发的插件只能运行在 Windows XP SP3 及以上版本和 Windows Server 2003 SP2 及以上版本系统，小栗子框架 v2.7.1 及以上版本中。这份文档中的 `SDK` 除非有特别说明否则都指代 `Cornerstone SDK`（此 SDK）。
+> **注意：**
+>
+> 使用此 SDK 开发的插件只能运行在 Windows XP SP3 及以上版本和 Windows Server 2003 SP2 及以上版本系统，小栗子框架 v2.7.1 及以上版本中。
 
 ## 版权声明
 
