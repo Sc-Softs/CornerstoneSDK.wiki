@@ -11,7 +11,7 @@ Cornerstone SDK 是一套针对 [小栗子框架](https://www.xiaolz.cn/) 的面
 
 > **注意：**
 >
-> 使用此 SDK 开发的插件只能运行在 Windows XP SP3 及以上版本和 Windows Server 2003 SP2 及以上版本系统，小栗子框架 v2.7.1 及以上版本中。
+> 使用此 SDK 开发的插件只能运行在 Windows XP SP3 及以上版本或 Windows Server 2003 SP2 及以上版本系统，小栗子框架 v2.7.1 及以上版本中。
 
 ### **请在不违反相关法律法规的前提下使用此 SDK！**
 
