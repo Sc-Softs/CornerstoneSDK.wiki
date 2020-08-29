@@ -1,6 +1,6 @@
 # 欢迎阅读 Cornerstone SDK 文档！
 
-Cornerstone SDK 是一套针对 [小栗子框架](https://www.xiaolz.cn/) 的面向现代 C++（使用 ISO C++17 标准）的插件开发工具，使用 [MIT License](https://github.com/Sc-Softs/CornerstoneSDK/blob/master/LICENSE) 进行许可，开源免费。使用此 SDK 开发的插件能原生运行在小栗子框架中。Cornerstone SDK 中的部分逻辑借鉴了 Corn SDK，用现代 C++ 实现了 Corn SDK 的大部分功能，也在 Corn SDK 的基础上进行了大量的创新。
+Cornerstone SDK 是一套针对 [小栗子框架](https://www.xiaolz.cn/) 的面向现代 C++（使用 ISO C++17 标准）的插件开发工具，使用 [MIT License](https://github.com/Sc-Softs/CornerstoneSDK/blob/master/LICENSE) 进行许可，开源免费。Cornerstone SDK 支持 Corn SDK 的大部分功能，使用此 SDK 开发的插件能原生运行在小栗子框架中。Cornerstone SDK 中的部分逻辑借鉴了 Corn SDK，用现代 C++ 实现了 Corn SDK 的大部分功能，也在 Corn SDK 的基础上进行了大量的创新。
 
 ### **请在不违反相关法律法规的前提下使用此 SDK！**
 
