@@ -1,6 +1,6 @@
 > **注意：**
 >
-> Cornerstone SDK 仅支持 GCC 7 及以上版本或 Clang 3.9 及以上版本。若要使用 Clang 请自行设置 `config/toolchain/BUILD.gn`。
+> Cornerstone SDK 仅支持 GCC 7 及以上版本或 Clang 4 及以上版本。若要使用 Clang 请自行设置 `config/toolchain/BUILD.gn`。
 
 ## 安装 tdm-gcc
 
