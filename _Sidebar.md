@@ -2,8 +2,6 @@
 
 - [简介](https://github.com/Sc-Softs/CornerstoneSDK/wiki)
 
-- [注意事项和版权声明](https://github.com/Sc-Softs/CornerstoneSDK/wiki/注意事项和版权声明)
-
 - [准备开发环境](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境)
 
   - [使用 VS + MSVC](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境-VS-MSVC)
