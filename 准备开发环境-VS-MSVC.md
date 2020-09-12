@@ -18,5 +18,5 @@
 
 ## 打开 Cornerstone SDK
 
-使用 Visual Studio 打开 `CornerstoneSDK.sln`，然后前往 [下一页（开发插件）](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件)。
+使用 Visual Studio 打开 `CornerstoneSDK.sln`，在左侧解决方案资源管理器中打开 `解决方案“CornerstoneSDK”（1个项目/共1个）->CornerstoneSDK->Plugin->plugin.cc`，然后前往 [下一页（开发插件）](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件)。
 
