@@ -40,5 +40,5 @@
 
 ## 打开 Cornerstone SDK
 
-使用 Visual Studio Code 打开 Cornerstone SDK 所在的文件夹，然后请前往 [下一页（开发插件）](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件)。
+使用 Visual Studio Code 打开 Cornerstone SDK 所在的文件夹，在左侧资源管理器中打开 `CORNERSTONESDK->src->plugin.cc`，然后请前往 [下一页（开发插件）](https://github.com/Sc-Softs/CornerstoneSDK/wiki/开发插件)。
 
