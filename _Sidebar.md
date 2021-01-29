@@ -6,7 +6,7 @@
 
   - [使用 VS + MSVC](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境-VS-MSVC)
 
-  - [使用 VSCode + GN + Ninja OR VSCode + CMake](https://github.com/Sc-Softs/CornerstoneSDK/wiki/准备开发环境-VSC-GN-Ninja)
+  - [使用 VSCode + GN + Ninja OR VSCode + CMake](https://github.com/Sc-Softs/CornerstoneSDK/wiki/%E5%87%86%E5%A4%87%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83-VSCode-GN-Ninja-OR-VSCode-CMake)
 
   - 使用 CMake（测试中）
 
