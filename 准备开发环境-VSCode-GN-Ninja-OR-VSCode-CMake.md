@@ -2,7 +2,7 @@
 >
 > Cornerstone SDK 仅支持 GCC 7 及以上版本或 Clang 4 及以上版本。若要使用 Clang 请自行设置 `config/toolchain/BUILD.gn`。
 
-## 安装 tdm-gcc
+## 安装 tdm-gcc (或使用CMake + MSVC)
 
 > **提示：**
 >
@@ -34,7 +34,9 @@
 
 - [Chinese (Simplified) Language Pack](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans)
 
-- [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
+- ~~[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)~~ (被clangd超越，为了开发效率，建议clangd!)
+- [clangd](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd)
+* 可选：[CMake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)
 
 ![](https://raw.githubusercontent.com/Sc-Softs/CornerstoneSDK/master/wiki/vsc-plugin.png)
 
